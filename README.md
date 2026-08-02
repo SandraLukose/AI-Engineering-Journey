@@ -36,7 +36,6 @@ This repository documents my learning journey from an MCA student to an AI Engin
 ```
 AI-Engineering-Journey
 │
-├── 00-Resources
 ├── 01-Week-01-AI-Basics-Python
 ├── 02-Week-02-DSA
 ├── 03-Week-03-Advanced-Python
