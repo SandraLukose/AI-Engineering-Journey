@@ -23,7 +23,7 @@ This repository documents my learning journey from an MCA student to an AI Engin
 
 | Week | Topic | Status |
 |------|-------|--------|
-| 1 | AI Basics + Python | ⏳ |
+| 1 | AI Basics + Python | 🟡 In Progress |
 | 2 | Data Structures & Algorithms | ⏳ |
 | 3 | Advanced Python | ⏳ |
 | 4 | Git & GitHub | ⏳ |
@@ -48,10 +48,28 @@ AI-Engineering-Journey
 ## 📈 Current Progress
 
 - ✅ Repository Created
-- ⏳ Week 1 Starting
-- 🚀 Projects Completed: 0
-- 📚 Topics Completed: 0
+- ✅ Week 1 Started
+- ✅ Topics Completed: 5
+  - Artificial Intelligence
+  - AI Family Tree
+  - Machine Learning
+  - Deep Learning
+  - Artificial Neural Networks
+- 🚀 Projects Completed: 1
+  - AI Decision Simulator
 
 ---
+## 📚 Completed Chapters
+
+### Week 1
+
+- ✅ Chapter 1 – Artificial Intelligence
+- ✅ Chapter 2 – AI Family Tree
+- ✅ Chapter 3 – Machine Learning
+- ✅ Chapter 4 – Deep Learning
+- ✅ Chapter 5 – Artificial Neural Networks
+
+🚧 Next Chapter:
+- Generative AI
 
 > "The expert in anything was once a beginner." – Helen Hayes
