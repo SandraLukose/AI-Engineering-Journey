@@ -71,8 +71,8 @@ By the end of this week, I aim to:
 | Project | Status |
 |---------|--------|
 | 🤖 AI Decision Simulator | ✅ Completed |
-| 📧 Spam Detection Simulator | ✅ Completed |
-| 🧠 ANN Layer Visualizer | ✅ Completed |
+| 📧 Spam Detection Simulator | ⏳ Upcoming |
+| 🧠 ANN Layer Visualizer | ⏳ Upcoming |
 
 ---
 
