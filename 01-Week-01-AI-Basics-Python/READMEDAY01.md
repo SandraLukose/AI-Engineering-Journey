@@ -7,6 +7,7 @@ Understand the fundamentals of Artificial Intelligence and its major domains.
 ## 📚 Topics
 
 - What is Artificial Intelligence?
+- AI Family Tree
 - Machine Learning
 - Deep Learning
 - Natural Language Processing (NLP)
